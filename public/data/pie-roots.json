@@ -1,0 +1,1585 @@
+{
+  "index": {
+    "give": ["deh3"],
+    "gift": ["deh3", "ghebh"],
+    "data": ["deh3"],
+    "donate": ["deh3"],
+    "water": ["wed", "akwa"],
+    "wet": ["wed"],
+    "fire": ["paewr", "hngnis"],
+    "burn": ["paewr", "bhrenu"],
+    "see": ["weid", "spek"],
+    "sight": ["weid", "spek"],
+    "vision": ["weid"],
+    "video": ["weid"],
+    "wise": ["weid"],
+    "know": ["gneh3", "weid"],
+    "knowledge": ["gneh3"],
+    "recognize": ["gneh3"],
+    "name": ["nomn"],
+    "nominal": ["nomn"],
+    "new": ["newo"],
+    "novel": ["newo"],
+    "nova": ["newo"],
+    "light": ["lewk", "legwh"],
+    "lunar": ["lewk"],
+    "illuminate": ["lewk"],
+    "sun": ["sewl", "swen"],
+    "solar": ["sewl"],
+    "star": ["hster"],
+    "stellar": ["hster"],
+    "astro": ["hster"],
+    "bear": ["bher"],
+    "carry": ["bher"],
+    "bring": ["bher"],
+    "fertile": ["bher"],
+    "stand": ["steh2"],
+    "state": ["steh2"],
+    "status": ["steh2"],
+    "station": ["steh2"],
+    "stable": ["steh2"],
+    "word": ["werdh"],
+    "verb": ["werdh"],
+    "speak": ["spek", "bha"],
+    "voice": ["wekw"],
+    "call": ["kelh1"],
+    "mind": ["men", "mneh"],
+    "mental": ["men"],
+    "memory": ["men", "mneh"],
+    "remember": ["men"],
+    "think": ["teng", "men"],
+    "thought": ["teng"],
+    "flow": ["plew", "srew"],
+    "stream": ["srew"],
+    "flux": ["plew"],
+    "flood": ["plew"],
+    "earth": ["dheghom", "hers"],
+    "ground": ["dheghom"],
+    "human": ["dheghom"],
+    "humble": ["dheghom"],
+    "move": ["mew"],
+    "motion": ["mew"],
+    "mobile": ["mew"],
+    "make": ["mag", "dheh1"],
+    "do": ["dheh1"],
+    "place": ["pleth2"],
+    "flat": ["pleth2"],
+    "power": ["poti"],
+    "potent": ["poti"],
+    "possible": ["poti"],
+    "life": ["gwyeh3"],
+    "live": ["gwyeh3"],
+    "vivid": ["gwyeh3"],
+    "biology": ["gwyeh3"],
+    "die": ["dhew"],
+    "death": ["dhew"],
+    "mortal": ["mer"],
+    "heart": ["kerd"],
+    "core": ["kerd"],
+    "courage": ["kerd"],
+    "hand": ["ghes"],
+    "eye": ["hokw"],
+    "optic": ["hokw"],
+    "foot": ["ped"],
+    "path": ["pent", "ped"],
+    "go": ["gheh", "hey"],
+    "come": ["gwem"],
+    "run": ["kers"],
+    "turn": ["kwel"],
+    "cycle": ["kwel"],
+    "wheel": ["kwel"],
+    "eat": ["hed"],
+    "food": ["pa"],
+    "feed": ["pa"],
+    "drink": ["peh3"],
+    "sleep": ["swep"],
+    "dream": ["dhrewgh"],
+    "grow": ["ghre"],
+    "green": ["ghre"],
+    "tree": ["drew"],
+    "wood": ["widhu"],
+    "stone": ["steyh2"],
+    "build": ["bheudh"],
+    "house": ["tkeh"],
+    "home": ["tkeh"],
+    "door": ["dhwer"],
+    "father": ["phter"],
+    "mother": ["mehter"],
+    "brother": ["bhrater"],
+    "sister": ["swesor"],
+    "son": ["suHnus"],
+    "daughter": ["dhugHter"],
+    "king": ["hreg"],
+    "rule": ["hreg"],
+    "reign": ["hreg"],
+    "god": ["ghewt", "dyew"],
+    "divine": ["dyew"],
+    "sky": ["dyew"],
+    "day": ["dyew"],
+    "night": ["nekwt"],
+    "moon": ["mehn"],
+    "month": ["mehn"],
+    "year": ["yehr"],
+    "time": ["deh"],
+    "old": ["hel"],
+    "young": ["hewn"],
+    "long": ["dlongho"],
+    "great": ["megh"],
+    "big": ["megh"],
+    "small": ["mey"],
+    "fast": ["hoku"],
+    "strong": ["strenk"],
+    "true": ["drew"],
+    "right": ["hreg"],
+    "good": ["ghedh"],
+    "love": ["lewbh", "keh"],
+    "friend": ["priy"],
+    "free": ["priy"],
+    "bond": ["bhendh"],
+    "bind": ["bhendh"],
+    "cut": ["sek"],
+    "break": ["bhreg"],
+    "join": ["yewg"],
+    "yoke": ["yewg"],
+    "weave": ["webh"],
+    "web": ["webh"],
+    "write": ["wrey"],
+    "draw": ["dhregh"],
+    "sing": ["sengwh"],
+    "song": ["sengwh"],
+    "dance": ["dhen"],
+    "play": ["pleh"],
+    "work": ["werg"],
+    "energy": ["werg"],
+    "organ": ["werg"],
+    "fight": ["pek"],
+    "war": ["wers"],
+    "peace": ["pag"],
+    "pay": ["pag"],
+    "sacred": ["sak"],
+    "holy": ["kailo"],
+    "whole": ["kailo"],
+    "heal": ["kailo"],
+    "health": ["kailo"],
+    "safe": ["sol"],
+    "save": ["sol"],
+    "color": ["kel"],
+    "hide": ["kel"],
+    "shape": ["sek"],
+    "form": ["morph", "bhergh"],
+    "bright": ["bhereg"],
+    "white": ["kweit"],
+    "black": ["bhleg"],
+    "red": ["hreudh"],
+    "blue": ["bhlew"],
+    "gold": ["ghel"],
+    "silver": ["harg"],
+    "iron": ["heyos"],
+    "metal": ["met"],
+    "deep": ["dhewb"],
+    "high": ["kel"],
+    "wide": ["weyt"],
+    "round": ["ret"],
+    "sharp": ["sker"],
+    "smooth": ["smey"],
+    "hard": ["kar"],
+    "soft": ["meldh"],
+    "warm": ["gwher"],
+    "cold": ["gel"],
+    "dry": ["ters"],
+    "full": ["pleh1"],
+    "empty": ["mey"],
+    "open": ["hewp"],
+    "close": ["klew"],
+    "begin": ["ghen"],
+    "end": ["hent"],
+    "create": ["kerh"],
+    "destroy": ["strew"],
+    "find": ["pent"],
+    "seek": ["seh2g"],
+    "search": ["seh2g"],
+    "lead": ["leyt"],
+    "follow": ["sekw"],
+    "send": ["sent"],
+    "take": ["dek"],
+    "hold": ["ghel"],
+    "touch": ["tag"],
+    "feel": ["pele"],
+    "hear": ["klew"],
+    "listen": ["klew"],
+    "smell": ["hod"],
+    "taste": ["gews"],
+    "choose": ["gews"],
+    "want": ["wen"],
+    "wish": ["wen"],
+    "will": ["welh"],
+    "can": ["gneh3"],
+    "able": ["ghebh"],
+    "teach": ["deyk"],
+    "learn": ["leys"],
+    "read": ["hreyd"],
+    "count": ["pew"],
+    "number": ["nem"],
+    "measure": ["meh"],
+    "one": ["hoy"],
+    "two": ["dwoh"],
+    "three": ["treys"],
+    "ten": ["dekm"],
+    "hundred": ["kmtom"],
+    "all": ["hel"],
+    "many": ["menegh"],
+    "few": ["paw"],
+    "same": ["sem"],
+    "other": ["hel"]
+  },
+  "roots": {
+    "deh3": {
+      "root": "*deh\u2083-",
+      "meaning": "to give",
+      "descendants": [
+        { "lang": "Latin", "word": "d\u014d, dare, datum" },
+        { "lang": "Sanskrit", "word": "dad\u0101ti (\u0926\u0926\u093e\u0924\u093f)" },
+        { "lang": "Ancient Greek", "word": "d\u00edd\u014dmi (\u03b4\u03af\u03b4\u03c9\u03bc\u03b9)" },
+        { "lang": "English", "word": "data, date, donate" }
+      ]
+    },
+    "ghebh": {
+      "root": "*g\u02b0eb\u02b0-",
+      "meaning": "to give, to take",
+      "descendants": [
+        { "lang": "Latin", "word": "habe\u014d" },
+        { "lang": "English", "word": "give, gift, gab" }
+      ]
+    },
+    "wed": {
+      "root": "*wed-",
+      "meaning": "water, wet",
+      "descendants": [
+        { "lang": "Latin", "word": "unda" },
+        { "lang": "Sanskrit", "word": "ud\u00e1n (\u0909\u0926\u0928\u094d)" },
+        { "lang": "Ancient Greek", "word": "h\u00fdd\u014dr (\u1f55\u03b4\u03c9\u03c1)" },
+        { "lang": "English", "word": "water, wet, wash" }
+      ]
+    },
+    "akwa": {
+      "root": "*h\u2082ekw\u02b7eh\u2082-",
+      "meaning": "water",
+      "descendants": [
+        { "lang": "Latin", "word": "aqua" },
+        { "lang": "English", "word": "aqua, aquatic" }
+      ]
+    },
+    "paewr": {
+      "root": "*peh\u2082wr\u0325-",
+      "meaning": "fire",
+      "descendants": [
+        { "lang": "Ancient Greek", "word": "p\u00fbr (\u03c0\u1fe6\u03c1)" },
+        { "lang": "English", "word": "fire, pyre, pyro-" }
+      ]
+    },
+    "hngnis": {
+      "root": "*h\u2081ng\u02b7nis-",
+      "meaning": "fire",
+      "descendants": [
+        { "lang": "Latin", "word": "ignis" },
+        { "lang": "Sanskrit", "word": "agn\u00ed (\u0905\u0917\u094d\u0928\u093f)" },
+        { "lang": "English", "word": "ignite, ignition" }
+      ]
+    },
+    "bhrenu": {
+      "root": "*b\u02b0ren-",
+      "meaning": "to burn",
+      "descendants": [
+        { "lang": "English", "word": "burn, brand, brandy" }
+      ]
+    },
+    "weid": {
+      "root": "*weyd-",
+      "meaning": "to see, to know",
+      "descendants": [
+        { "lang": "Latin", "word": "vide\u014d, v\u012bs\u012d" },
+        { "lang": "Sanskrit", "word": "v\u00e9da (\u0935\u0947\u0926)" },
+        { "lang": "Ancient Greek", "word": "e\u00eed\u014d (\u03b5\u1f34\u03b4\u03c9)" },
+        { "lang": "English", "word": "wise, vision, video, wit" }
+      ]
+    },
+    "spek": {
+      "root": "*spe\u1e31-",
+      "meaning": "to see, to observe",
+      "descendants": [
+        { "lang": "Latin", "word": "speci\u014d, specere" },
+        { "lang": "Sanskrit", "word": "sp\u00e1\u015byati (\u0938\u094d\u092a\u0936\u094d\u092f\u0924\u093f)" },
+        { "lang": "English", "word": "spectrum, species, spectacle" }
+      ]
+    },
+    "gneh3": {
+      "root": "*\u01f5neh\u2083-",
+      "meaning": "to know",
+      "descendants": [
+        { "lang": "Latin", "word": "gn\u014dsc\u014d, n\u014dsc\u014d" },
+        { "lang": "Sanskrit", "word": "j\u00f1\u0101 (\u091c\u094d\u091e\u093e)" },
+        { "lang": "Ancient Greek", "word": "gign\u1e53sk\u014d (\u03b3\u03b9\u03b3\u03bd\u03ce\u03c3\u03ba\u03c9)" },
+        { "lang": "English", "word": "know, gnostic, cognition" }
+      ]
+    },
+    "nomn": {
+      "root": "*h\u2081n\u00f3mn\u0325-",
+      "meaning": "name",
+      "descendants": [
+        { "lang": "Latin", "word": "n\u014dmen" },
+        { "lang": "Sanskrit", "word": "n\u0101man (\u0928\u093e\u092e\u0928\u094d)" },
+        { "lang": "Ancient Greek", "word": "\u00f3noma (\u1f44\u03bd\u03bf\u03bc\u03b1)" },
+        { "lang": "English", "word": "name, noun, nominal" }
+      ]
+    },
+    "newo": {
+      "root": "*n\u00e9wos",
+      "meaning": "new",
+      "descendants": [
+        { "lang": "Latin", "word": "novus" },
+        { "lang": "Sanskrit", "word": "n\u00e1va (\u0928\u0935)" },
+        { "lang": "Ancient Greek", "word": "n\u00e9os (\u03bd\u03ad\u03bf\u03c2)" },
+        { "lang": "English", "word": "new, neo-, novel, nova" }
+      ]
+    },
+    "lewk": {
+      "root": "*lewk-",
+      "meaning": "light, brightness",
+      "descendants": [
+        { "lang": "Latin", "word": "l\u016bx, l\u016bcere" },
+        { "lang": "Sanskrit", "word": "r\u00f3cas (\u0930\u094b\u091a\u0938\u094d)" },
+        { "lang": "Ancient Greek", "word": "leuk\u00f3s (\u03bb\u03b5\u03c5\u03ba\u03cc\u03c2)" },
+        { "lang": "English", "word": "light, lucid, lunar" }
+      ]
+    },
+    "legwh": {
+      "root": "*leg\u02b7\u02b0-",
+      "meaning": "light (in weight)",
+      "descendants": [
+        { "lang": "Latin", "word": "levis" },
+        { "lang": "English", "word": "light (adj.), lever" }
+      ]
+    },
+    "sewl": {
+      "root": "*s\u00f3h\u2082wl\u0325-",
+      "meaning": "sun",
+      "descendants": [
+        { "lang": "Latin", "word": "s\u014dl" },
+        { "lang": "Sanskrit", "word": "s\u016brya (\u0938\u0942\u0930\u094d\u092f)" },
+        { "lang": "Ancient Greek", "word": "h\u1e17lios (\u1f25\u03bb\u03b9\u03bf\u03c2)" },
+        { "lang": "English", "word": "sun, solar, solstice" }
+      ]
+    },
+    "swen": {
+      "root": "*swenh\u2082-",
+      "meaning": "to sound, to resonate",
+      "descendants": [
+        { "lang": "Latin", "word": "sonus" },
+        { "lang": "English", "word": "sound, sonic" }
+      ]
+    },
+    "hster": {
+      "root": "*h\u2082st\u1e17r",
+      "meaning": "star",
+      "descendants": [
+        { "lang": "Latin", "word": "st\u0113lla" },
+        { "lang": "Sanskrit", "word": "star (\u0938\u094d\u0924\u0930\u094d)" },
+        { "lang": "Ancient Greek", "word": "ast\u1e17r (\u1f00\u03c3\u03c4\u03ae\u03c1)" },
+        { "lang": "English", "word": "star, stellar, astro-" }
+      ]
+    },
+    "bher": {
+      "root": "*b\u02b0er-",
+      "meaning": "to carry, to bear",
+      "descendants": [
+        { "lang": "Latin", "word": "fer\u014d, ferre" },
+        { "lang": "Sanskrit", "word": "bh\u00e1rati (\u092d\u0930\u0924\u093f)" },
+        { "lang": "Ancient Greek", "word": "ph\u00e9r\u014d (\u03c6\u03ad\u03c1\u03c9)" },
+        { "lang": "English", "word": "bear, birth, fertile" }
+      ]
+    },
+    "steh2": {
+      "root": "*steh\u2082-",
+      "meaning": "to stand",
+      "descendants": [
+        { "lang": "Latin", "word": "st\u014d, st\u0101re" },
+        { "lang": "Sanskrit", "word": "t\u00ed\u1e63\u1e6dhati (\u0924\u093f\u0937\u094d\u0920\u0924\u093f)" },
+        { "lang": "Ancient Greek", "word": "h\u00edst\u0113mi (\u1f35\u03c3\u03c4\u03b7\u03bc\u03b9)" },
+        { "lang": "English", "word": "stand, state, station, stable" }
+      ]
+    },
+    "werdh": {
+      "root": "*werdh-",
+      "meaning": "word, to speak",
+      "descendants": [
+        { "lang": "Latin", "word": "verbum" },
+        { "lang": "English", "word": "word, verb" }
+      ]
+    },
+    "bha": {
+      "root": "*b\u02b0eh\u2082-",
+      "meaning": "to say, to speak",
+      "descendants": [
+        { "lang": "Latin", "word": "f\u0101r\u012b, f\u0101bula" },
+        { "lang": "Ancient Greek", "word": "ph\u0113m\u00ed (\u03c6\u03b7\u03bc\u03af)" },
+        { "lang": "English", "word": "fable, fame, phone" }
+      ]
+    },
+    "wekw": {
+      "root": "*wekw-",
+      "meaning": "to speak, voice",
+      "descendants": [
+        { "lang": "Latin", "word": "v\u014dx" },
+        { "lang": "Sanskrit", "word": "v\u00e1k (\u0935\u093e\u0915\u094d)" },
+        { "lang": "English", "word": "voice, vocal, vowel" }
+      ]
+    },
+    "kelh1": {
+      "root": "*kelh\u2081-",
+      "meaning": "to call, to shout",
+      "descendants": [
+        { "lang": "Latin", "word": "cal\u014d, clam\u014d" },
+        { "lang": "Ancient Greek", "word": "kal\u00e9\u014d (\u03ba\u03b1\u03bb\u03ad\u03c9)" },
+        { "lang": "English", "word": "call, claim, exclaim" }
+      ]
+    },
+    "men": {
+      "root": "*men-",
+      "meaning": "to think, mind",
+      "descendants": [
+        { "lang": "Latin", "word": "m\u0113ns" },
+        { "lang": "Sanskrit", "word": "m\u00e1nas (\u092e\u0928\u0938\u094d)" },
+        { "lang": "Ancient Greek", "word": "m\u00e9nos (\u03bc\u03ad\u03bd\u03bf\u03c2)" },
+        { "lang": "English", "word": "mind, mental, mania" }
+      ]
+    },
+    "mneh": {
+      "root": "*mneh\u2081-",
+      "meaning": "to remember",
+      "descendants": [
+        { "lang": "Latin", "word": "memini" },
+        { "lang": "Ancient Greek", "word": "mn\u0113m\u0113 (\u03bc\u03bd\u03ae\u03bc\u03b7)" },
+        { "lang": "English", "word": "memory, mnemonic" }
+      ]
+    },
+    "teng": {
+      "root": "*teng-",
+      "meaning": "to think, to feel",
+      "descendants": [
+        { "lang": "Latin", "word": "tongeo" },
+        { "lang": "English", "word": "think, thought, thank" }
+      ]
+    },
+    "plew": {
+      "root": "*plew-",
+      "meaning": "to flow, to swim",
+      "descendants": [
+        { "lang": "Latin", "word": "flu\u014d" },
+        { "lang": "Sanskrit", "word": "pl\u00e1vate (\u092a\u094d\u0932\u0935\u0924\u0947)" },
+        { "lang": "Ancient Greek", "word": "pl\u00e9\u014d (\u03c0\u03bb\u03ad\u03c9)" },
+        { "lang": "English", "word": "flow, flood, flux, fluid" }
+      ]
+    },
+    "srew": {
+      "root": "*srew-",
+      "meaning": "to flow, stream",
+      "descendants": [
+        { "lang": "Ancient Greek", "word": "rh\u00e9\u014d (\u1fe5\u03ad\u03c9)" },
+        { "lang": "English", "word": "stream, rhythm" }
+      ]
+    },
+    "dheghom": {
+      "root": "*d\u02b0\u00e9g\u02b0om-",
+      "meaning": "earth, ground",
+      "descendants": [
+        { "lang": "Latin", "word": "humus, hom\u014d" },
+        { "lang": "Sanskrit", "word": "k\u1e63\u00e1m (\u0915\u094d\u0937\u093e\u092e\u094d)" },
+        { "lang": "Ancient Greek", "word": "khth\u1e53n (\u03c7\u03b8\u03ce\u03bd)" },
+        { "lang": "English", "word": "human, humble, humus" }
+      ]
+    },
+    "hers": {
+      "root": "*h\u2081er-",
+      "meaning": "earth",
+      "descendants": [
+        { "lang": "English", "word": "earth, era" }
+      ]
+    },
+    "mew": {
+      "root": "*mew-",
+      "meaning": "to move, to push",
+      "descendants": [
+        { "lang": "Latin", "word": "move\u014d" },
+        { "lang": "English", "word": "move, motion, mobile, moment" }
+      ]
+    },
+    "mag": {
+      "root": "*mag-",
+      "meaning": "to knead, to make",
+      "descendants": [
+        { "lang": "Ancient Greek", "word": "m\u00e1ss\u014d (\u03bc\u03ac\u03c3\u03c3\u03c9)" },
+        { "lang": "English", "word": "make, match, mass" }
+      ]
+    },
+    "dheh1": {
+      "root": "*d\u02b0eh\u2081-",
+      "meaning": "to put, to place, to do",
+      "descendants": [
+        { "lang": "Latin", "word": "f\u0113c\u012b, facere" },
+        { "lang": "Sanskrit", "word": "d\u00e1dh\u0101ti (\u0926\u0927\u093e\u0924\u093f)" },
+        { "lang": "Ancient Greek", "word": "t\u00edth\u0113mi (\u03c4\u03af\u03b8\u03b7\u03bc\u03b9)" },
+        { "lang": "English", "word": "do, deed, fact, theme" }
+      ]
+    },
+    "pleth2": {
+      "root": "*pleth\u2082-",
+      "meaning": "flat, to spread",
+      "descendants": [
+        { "lang": "Latin", "word": "planus" },
+        { "lang": "Sanskrit", "word": "prathati (\u092a\u094d\u0930\u0925\u0924\u093f)" },
+        { "lang": "Ancient Greek", "word": "plat\u00fas (\u03c0\u03bb\u03b1\u03c4\u03cd\u03c2)" },
+        { "lang": "English", "word": "flat, plate, place, plain" }
+      ]
+    },
+    "poti": {
+      "root": "*poti-",
+      "meaning": "powerful, lord",
+      "descendants": [
+        { "lang": "Latin", "word": "potis, potens" },
+        { "lang": "Sanskrit", "word": "p\u00e1ti (\u092a\u0924\u093f)" },
+        { "lang": "Ancient Greek", "word": "p\u00f3sis (\u03c0\u03cc\u03c3\u03b9\u03c2)" },
+        { "lang": "English", "word": "power, potent, possible" }
+      ]
+    },
+    "gwyeh3": {
+      "root": "*g\u02b7yeh\u2083-",
+      "meaning": "to live",
+      "descendants": [
+        { "lang": "Latin", "word": "v\u012bv\u014d, v\u012bta" },
+        { "lang": "Sanskrit", "word": "j\u012bvati (\u091c\u0940\u0935\u0924\u093f)" },
+        { "lang": "Ancient Greek", "word": "b\u00edos (\u03b2\u03af\u03bf\u03c2)" },
+        { "lang": "English", "word": "vivid, vital, biology, zoo" }
+      ]
+    },
+    "dhew": {
+      "root": "*d\u02b0ew-",
+      "meaning": "to die, to pass away",
+      "descendants": [
+        { "lang": "Latin", "word": "funus" },
+        { "lang": "English", "word": "die, dead, death" }
+      ]
+    },
+    "mer": {
+      "root": "*mer-",
+      "meaning": "to die",
+      "descendants": [
+        { "lang": "Latin", "word": "mors, mort\u0101lis" },
+        { "lang": "Sanskrit", "word": "m\u1e5bti (\u092e\u0943\u0924\u093f)" },
+        { "lang": "English", "word": "mortal, murder, mort" }
+      ]
+    },
+    "kerd": {
+      "root": "*\u1e31\u00e9rd-",
+      "meaning": "heart",
+      "descendants": [
+        { "lang": "Latin", "word": "cor, cordis" },
+        { "lang": "Sanskrit", "word": "h\u1e5bd (\u0939\u0943\u0926\u094d)" },
+        { "lang": "Ancient Greek", "word": "kard\u00eda (\u03ba\u03b1\u03c1\u03b4\u03af\u03b1)" },
+        { "lang": "English", "word": "heart, core, courage, cardiac" }
+      ]
+    },
+    "ghes": {
+      "root": "*g\u02b0es-",
+      "meaning": "hand",
+      "descendants": [
+        { "lang": "Sanskrit", "word": "h\u00e1sta (\u0939\u0938\u094d\u0924)" },
+        { "lang": "Ancient Greek", "word": "khe\u00edr (\u03c7\u03b5\u03af\u03c1)" },
+        { "lang": "English", "word": "hand (via Germanic)" }
+      ]
+    },
+    "hokw": {
+      "root": "*h\u2083ekw-",
+      "meaning": "to see, eye",
+      "descendants": [
+        { "lang": "Latin", "word": "oculus" },
+        { "lang": "Sanskrit", "word": "\u00e1k\u1e63i (\u0905\u0915\u094d\u0937\u093f)" },
+        { "lang": "Ancient Greek", "word": "\u00f3ps (\u1f44\u03c8)" },
+        { "lang": "English", "word": "eye, optic, ocular" }
+      ]
+    },
+    "ped": {
+      "root": "*ped-",
+      "meaning": "foot",
+      "descendants": [
+        { "lang": "Latin", "word": "p\u0113s, pedis" },
+        { "lang": "Sanskrit", "word": "p\u00e1d (\u092a\u093e\u0926\u094d)" },
+        { "lang": "Ancient Greek", "word": "po\u00fas (\u03c0\u03bf\u03cd\u03c2)" },
+        { "lang": "English", "word": "foot, pedal, pedestrian" }
+      ]
+    },
+    "pent": {
+      "root": "*pent-",
+      "meaning": "to walk, to go",
+      "descendants": [
+        { "lang": "Latin", "word": "p\u014dns, pontis" },
+        { "lang": "Ancient Greek", "word": "p\u00e1tos (\u03c0\u03ac\u03c4\u03bf\u03c2)" },
+        { "lang": "English", "word": "path, find, pontoon" }
+      ]
+    },
+    "gheh": {
+      "root": "*g\u02b0eh-",
+      "meaning": "to go, to leave",
+      "descendants": [
+        { "lang": "English", "word": "go, gang" }
+      ]
+    },
+    "hey": {
+      "root": "*h\u2081ey-",
+      "meaning": "to go",
+      "descendants": [
+        { "lang": "Latin", "word": "e\u014d, \u012bre" },
+        { "lang": "Sanskrit", "word": "\u00e9ti (\u090f\u0924\u093f)" },
+        { "lang": "Ancient Greek", "word": "e\u00eemi (\u03b5\u1f36\u03bc\u03b9)" },
+        { "lang": "English", "word": "exit, ion, itinerary" }
+      ]
+    },
+    "gwem": {
+      "root": "*g\u02b7em-",
+      "meaning": "to come, to go",
+      "descendants": [
+        { "lang": "Latin", "word": "veni\u014d" },
+        { "lang": "Sanskrit", "word": "g\u00e1mati (\u0917\u092e\u0924\u093f)" },
+        { "lang": "Ancient Greek", "word": "ba\u00edn\u014d (\u03b2\u03b1\u03af\u03bd\u03c9)" },
+        { "lang": "English", "word": "come, advent, venture" }
+      ]
+    },
+    "kers": {
+      "root": "*\u1e31ers-",
+      "meaning": "to run",
+      "descendants": [
+        { "lang": "Latin", "word": "curr\u014d" },
+        { "lang": "English", "word": "run, course, current, car" }
+      ]
+    },
+    "kwel": {
+      "root": "*kwel-",
+      "meaning": "to turn, to move around",
+      "descendants": [
+        { "lang": "Latin", "word": "col\u014d, colere" },
+        { "lang": "Sanskrit", "word": "c\u00e1rati (\u091a\u0930\u0924\u093f)" },
+        { "lang": "Ancient Greek", "word": "p\u00e9lomai (\u03c0\u03ad\u03bb\u03bf\u03bc\u03b1\u03b9)" },
+        { "lang": "English", "word": "wheel, cycle, colony, culture" }
+      ]
+    },
+    "werg": {
+      "root": "*wer\u01f5-",
+      "meaning": "to work, to do",
+      "descendants": [
+        { "lang": "Ancient Greek", "word": "\u00e9rgon (\u1f14\u03c1\u03b3\u03bf\u03bd)" },
+        { "lang": "English", "word": "work, wrought, energy, organ" }
+      ]
+    },
+    "ghre": {
+      "root": "*g\u02b0reh\u2081-",
+      "meaning": "to grow, to become green",
+      "descendants": [
+        { "lang": "Latin", "word": "gr\u0101men" },
+        { "lang": "English", "word": "grow, green, grass, grain" }
+      ]
+    },
+    "drew": {
+      "root": "*d\u00f3ru-",
+      "meaning": "tree, wood",
+      "descendants": [
+        { "lang": "Sanskrit", "word": "d\u0101ru (\u0926\u093e\u0930\u0941)" },
+        { "lang": "Ancient Greek", "word": "d\u00f3ry (\u03b4\u03cc\u03c1\u03c5)" },
+        { "lang": "English", "word": "tree, true, trust" }
+      ]
+    },
+    "widhu": {
+      "root": "*widhu-",
+      "meaning": "tree, wood",
+      "descendants": [
+        { "lang": "English", "word": "wood, wild" }
+      ]
+    },
+    "steyh2": {
+      "root": "*steyh\u2082-",
+      "meaning": "stone, to stiffen",
+      "descendants": [
+        { "lang": "Ancient Greek", "word": "st\u00eda (\u03c3\u03c4\u03af\u03b1)" },
+        { "lang": "English", "word": "stone, stiff" }
+      ]
+    },
+    "bheudh": {
+      "root": "*b\u02b0ewd\u02b0-",
+      "meaning": "to be aware, to awaken",
+      "descendants": [
+        { "lang": "Sanskrit", "word": "b\u00f3dhati (\u092c\u094b\u0927\u0924\u093f)" },
+        { "lang": "English", "word": "bid, Buddha" }
+      ]
+    },
+    "tkeh": {
+      "root": "*t\u1e31e\u1e31-",
+      "meaning": "to produce, to create",
+      "descendants": [
+        { "lang": "Sanskrit", "word": "tak\u1e63an (\u0924\u0915\u094d\u0937\u0923\u094d)" },
+        { "lang": "Ancient Greek", "word": "t\u00e9kton (\u03c4\u03ad\u03ba\u03c4\u03c9\u03bd)" },
+        { "lang": "English", "word": "technical, architect, text" }
+      ]
+    },
+    "dhwer": {
+      "root": "*d\u02b0wer-",
+      "meaning": "door, gate",
+      "descendants": [
+        { "lang": "Latin", "word": "for\u0113s" },
+        { "lang": "Sanskrit", "word": "dv\u0101r (\u0926\u094d\u0935\u093e\u0930\u094d)" },
+        { "lang": "Ancient Greek", "word": "th\u00fdra (\u03b8\u03cd\u03c1\u03b1)" },
+        { "lang": "English", "word": "door, forum" }
+      ]
+    },
+    "phter": {
+      "root": "*ph\u2082t\u1e17r",
+      "meaning": "father",
+      "descendants": [
+        { "lang": "Latin", "word": "pater" },
+        { "lang": "Sanskrit", "word": "pit\u1e5b (\u092a\u093f\u0924\u0943)" },
+        { "lang": "Ancient Greek", "word": "pat\u1e17r (\u03c0\u03b1\u03c4\u03ae\u03c1)" },
+        { "lang": "English", "word": "father, paternal" }
+      ]
+    },
+    "mehter": {
+      "root": "*meh\u2082t\u1e17r",
+      "meaning": "mother",
+      "descendants": [
+        { "lang": "Latin", "word": "m\u0101ter" },
+        { "lang": "Sanskrit", "word": "m\u0101t\u1e5b (\u092e\u093e\u0924\u0943)" },
+        { "lang": "Ancient Greek", "word": "m\u1e17t\u0113r (\u03bc\u03ae\u03c4\u03b7\u03c1)" },
+        { "lang": "English", "word": "mother, maternal, matrix" }
+      ]
+    },
+    "bhrater": {
+      "root": "*b\u02b0reh\u2082t\u1e17r",
+      "meaning": "brother",
+      "descendants": [
+        { "lang": "Latin", "word": "fr\u0101ter" },
+        { "lang": "Sanskrit", "word": "bhr\u0101t\u1e5b (\u092d\u094d\u0930\u093e\u0924\u0943)" },
+        { "lang": "Ancient Greek", "word": "phr\u0101t\u1e17r (\u03c6\u03c1\u03b1\u03c4\u03ae\u03c1)" },
+        { "lang": "English", "word": "brother, fraternal" }
+      ]
+    },
+    "swesor": {
+      "root": "*sw\u00e9sor",
+      "meaning": "sister",
+      "descendants": [
+        { "lang": "Latin", "word": "soror" },
+        { "lang": "Sanskrit", "word": "sv\u00e1s\u1e5b (\u0938\u094d\u0935\u0938\u0943)" },
+        { "lang": "English", "word": "sister, sorority" }
+      ]
+    },
+    "suHnus": {
+      "root": "*suHn\u00fas",
+      "meaning": "son",
+      "descendants": [
+        { "lang": "Sanskrit", "word": "s\u016bn\u00fa (\u0938\u0942\u0928\u0941)" },
+        { "lang": "Ancient Greek", "word": "hui\u00f3s (\u03c5\u1f31\u03cc\u03c2)" },
+        { "lang": "English", "word": "son" }
+      ]
+    },
+    "dhugHter": {
+      "root": "*d\u02b0ugh\u2082t\u1e17r",
+      "meaning": "daughter",
+      "descendants": [
+        { "lang": "Sanskrit", "word": "duhit\u1e5b (\u0926\u0941\u0939\u093f\u0924\u0943)" },
+        { "lang": "Ancient Greek", "word": "thug\u00e1t\u0113r (\u03b8\u03c5\u03b3\u03ac\u03c4\u03b7\u03c1)" },
+        { "lang": "English", "word": "daughter" }
+      ]
+    },
+    "ghewt": {
+      "root": "*g\u02b0ew-",
+      "meaning": "to pour, to offer",
+      "descendants": [
+        { "lang": "Latin", "word": "fund\u014d" },
+        { "lang": "English", "word": "god, gust, geyser" }
+      ]
+    },
+    "dyew": {
+      "root": "*dyew-",
+      "meaning": "sky, heaven, god",
+      "descendants": [
+        { "lang": "Latin", "word": "deus, di\u0113s, Iuppiter" },
+        { "lang": "Sanskrit", "word": "dy\u00e1us (\u0926\u094d\u092f\u094c\u0903)" },
+        { "lang": "Ancient Greek", "word": "Ze\u00fas (\u0396\u03b5\u03cd\u03c2)" },
+        { "lang": "English", "word": "divine, deity, Tuesday" }
+      ]
+    },
+    "nekwt": {
+      "root": "*n\u00e9kw-t-",
+      "meaning": "night",
+      "descendants": [
+        { "lang": "Latin", "word": "nox, noctis" },
+        { "lang": "Sanskrit", "word": "n\u00e1kt (\u0928\u0915\u094d\u0924\u094d)" },
+        { "lang": "Ancient Greek", "word": "n\u00fdx (\u03bd\u03cd\u03be)" },
+        { "lang": "English", "word": "night, nocturnal" }
+      ]
+    },
+    "mehn": {
+      "root": "*m\u00e9h\u2081n\u014dt-",
+      "meaning": "moon, month",
+      "descendants": [
+        { "lang": "Latin", "word": "m\u0113nsis" },
+        { "lang": "Sanskrit", "word": "m\u0101s (\u092e\u093e\u0938\u094d)" },
+        { "lang": "Ancient Greek", "word": "m\u1e17n (\u03bc\u03ae\u03bd)" },
+        { "lang": "English", "word": "moon, month, menstrual" }
+      ]
+    },
+    "yehr": {
+      "root": "*yeh\u2081r-",
+      "meaning": "year, season",
+      "descendants": [
+        { "lang": "Ancient Greek", "word": "h\u1e53ra (\u1f65\u03c1\u03b1)" },
+        { "lang": "English", "word": "year, hour" }
+      ]
+    },
+    "deh": {
+      "root": "*deh\u2082-",
+      "meaning": "to divide",
+      "descendants": [
+        { "lang": "Ancient Greek", "word": "da\u00edomai (\u03b4\u03b1\u03af\u03bf\u03bc\u03b1\u03b9)" },
+        { "lang": "English", "word": "time, tide, demon" }
+      ]
+    },
+    "hel": {
+      "root": "*h\u2082el-",
+      "meaning": "beyond, other",
+      "descendants": [
+        { "lang": "Latin", "word": "alius, alter" },
+        { "lang": "English", "word": "else, other, alien, alter" }
+      ]
+    },
+    "hewn": {
+      "root": "*h\u2082yuh\u2081en-",
+      "meaning": "young, vital force",
+      "descendants": [
+        { "lang": "Latin", "word": "iuvenis" },
+        { "lang": "Sanskrit", "word": "y\u00favan (\u092f\u0941\u0935\u0928\u094d)" },
+        { "lang": "English", "word": "young, junior, juvenile" }
+      ]
+    },
+    "dlongho": {
+      "root": "*dlongh\u00f3s",
+      "meaning": "long",
+      "descendants": [
+        { "lang": "Latin", "word": "longus" },
+        { "lang": "English", "word": "long" }
+      ]
+    },
+    "megh": {
+      "root": "*meg\u02b0-",
+      "meaning": "great, big",
+      "descendants": [
+        { "lang": "Latin", "word": "magnus" },
+        { "lang": "Sanskrit", "word": "mah\u00e1nt (\u092e\u0939\u0924\u094d)" },
+        { "lang": "Ancient Greek", "word": "m\u00e9gas (\u03bc\u03ad\u03b3\u03b1\u03c2)" },
+        { "lang": "English", "word": "mega, much, major" }
+      ]
+    },
+    "mey": {
+      "root": "*mey-",
+      "meaning": "small, to diminish",
+      "descendants": [
+        { "lang": "Latin", "word": "minor, minus" },
+        { "lang": "English", "word": "small, minor, minute" }
+      ]
+    },
+    "hoku": {
+      "root": "*h\u2081\u014d\u1e31\u00fa-",
+      "meaning": "swift",
+      "descendants": [
+        { "lang": "Latin", "word": "\u014dcior" },
+        { "lang": "English", "word": "fast (via Germanic)" }
+      ]
+    },
+    "strenk": {
+      "root": "*strenk-",
+      "meaning": "tight, narrow, strong",
+      "descendants": [
+        { "lang": "Latin", "word": "string\u014d" },
+        { "lang": "English", "word": "strong, string, strict" }
+      ]
+    },
+    "ghedh": {
+      "root": "*g\u02b0ed\u02b0-",
+      "meaning": "to unite, to join, to fit",
+      "descendants": [
+        { "lang": "English", "word": "good, gather, together" }
+      ]
+    },
+    "lewbh": {
+      "root": "*lewb\u02b0-",
+      "meaning": "to love, to desire",
+      "descendants": [
+        { "lang": "Latin", "word": "libet, lib\u012bd\u014d" },
+        { "lang": "Sanskrit", "word": "l\u00f3bhati (\u0932\u094b\u092d\u0924\u093f)" },
+        { "lang": "English", "word": "love, lief, believe" }
+      ]
+    },
+    "keh": {
+      "root": "*keh\u2082-",
+      "meaning": "to like, to desire",
+      "descendants": [
+        { "lang": "Latin", "word": "c\u0101rus" },
+        { "lang": "English", "word": "care, charity, caress" }
+      ]
+    },
+    "priy": {
+      "root": "*preyH-",
+      "meaning": "to love, to please",
+      "descendants": [
+        { "lang": "Sanskrit", "word": "priy\u00e1 (\u092a\u094d\u0930\u093f\u092f)" },
+        { "lang": "English", "word": "free, friend, Freya" }
+      ]
+    },
+    "bhendh": {
+      "root": "*b\u02b0end\u02b0-",
+      "meaning": "to bind",
+      "descendants": [
+        { "lang": "Sanskrit", "word": "badhn\u0101ti (\u092c\u0927\u094d\u0928\u093e\u0924\u093f)" },
+        { "lang": "English", "word": "bind, bond, band, bundle" }
+      ]
+    },
+    "sek": {
+      "root": "*sek-",
+      "meaning": "to cut",
+      "descendants": [
+        { "lang": "Latin", "word": "sec\u014d, sect\u012b\u014d" },
+        { "lang": "English", "word": "cut, section, segment, saw" }
+      ]
+    },
+    "bhreg": {
+      "root": "*b\u02b0reg-",
+      "meaning": "to break",
+      "descendants": [
+        { "lang": "Latin", "word": "frang\u014d" },
+        { "lang": "English", "word": "break, fraction, fragment" }
+      ]
+    },
+    "yewg": {
+      "root": "*yewg-",
+      "meaning": "to join, to yoke",
+      "descendants": [
+        { "lang": "Latin", "word": "iung\u014d, iugum" },
+        { "lang": "Sanskrit", "word": "yun\u00e1kti (\u092f\u0941\u0928\u0915\u094d\u0924\u093f)" },
+        { "lang": "Ancient Greek", "word": "ze\u00fagnymi (\u03b6\u03b5\u03cd\u03b3\u03bd\u03c5\u03bc\u03b9)" },
+        { "lang": "English", "word": "yoke, join, jugular, yoga" }
+      ]
+    },
+    "webh": {
+      "root": "*web\u02b0-",
+      "meaning": "to weave",
+      "descendants": [
+        { "lang": "English", "word": "weave, web, wasp" }
+      ]
+    },
+    "wrey": {
+      "root": "*wrey-",
+      "meaning": "to turn, to bend",
+      "descendants": [
+        { "lang": "English", "word": "write, wrist, wreath" }
+      ]
+    },
+    "dhregh": {
+      "root": "*d\u02b0reg\u02b0-",
+      "meaning": "to pull, to drag",
+      "descendants": [
+        { "lang": "Latin", "word": "trah\u014d" },
+        { "lang": "English", "word": "draw, drag, tractor" }
+      ]
+    },
+    "sengwh": {
+      "root": "*sengw\u02b0-",
+      "meaning": "to sing, to chant",
+      "descendants": [
+        { "lang": "English", "word": "sing, song" }
+      ]
+    },
+    "dhen": {
+      "root": "*d\u02b0en-",
+      "meaning": "to set in motion",
+      "descendants": [
+        { "lang": "Sanskrit", "word": "dhanvati (\u0927\u0928\u094d\u0935\u0924\u093f)" },
+        { "lang": "English", "word": "dance (via Old French)" }
+      ]
+    },
+    "pleh": {
+      "root": "*pleh-",
+      "meaning": "to play",
+      "descendants": [
+        { "lang": "English", "word": "play, pledge" }
+      ]
+    },
+    "wers": {
+      "root": "*wers-",
+      "meaning": "to confuse, to mix up",
+      "descendants": [
+        { "lang": "English", "word": "war, worse, worst" }
+      ]
+    },
+    "pag": {
+      "root": "*peh\u2082g-",
+      "meaning": "to fasten, to fix",
+      "descendants": [
+        { "lang": "Latin", "word": "p\u0101x, pang\u014d" },
+        { "lang": "English", "word": "peace, pact, pay, page" }
+      ]
+    },
+    "pek": {
+      "root": "*pek-",
+      "meaning": "to pluck, to comb",
+      "descendants": [
+        { "lang": "Latin", "word": "pect\u014d" },
+        { "lang": "Ancient Greek", "word": "p\u00e9k\u014d (\u03c0\u03ad\u03ba\u03c9)" },
+        { "lang": "English", "word": "fight, foe, pecten" }
+      ]
+    },
+    "sak": {
+      "root": "*sak-",
+      "meaning": "to sanctify",
+      "descendants": [
+        { "lang": "Latin", "word": "sacer, sacr\u014d" },
+        { "lang": "English", "word": "sacred, saint, sacrifice" }
+      ]
+    },
+    "kailo": {
+      "root": "*kailo-",
+      "meaning": "whole, uninjured, of good omen",
+      "descendants": [
+        { "lang": "English", "word": "whole, holy, hale, heal, health" }
+      ]
+    },
+    "sol": {
+      "root": "*sol-",
+      "meaning": "whole, well-kept",
+      "descendants": [
+        { "lang": "Latin", "word": "salvus, s\u014dlus" },
+        { "lang": "English", "word": "safe, save, solid, salute" }
+      ]
+    },
+    "kel": {
+      "root": "*\u1e31el-",
+      "meaning": "to cover, to hide",
+      "descendants": [
+        { "lang": "Latin", "word": "cel\u014d, color" },
+        { "lang": "English", "word": "cell, color, conceal, hall, hell" }
+      ]
+    },
+    "morph": {
+      "root": "*merp\u02b0-",
+      "meaning": "form, shape",
+      "descendants": [
+        { "lang": "Ancient Greek", "word": "morph\u1e17 (\u03bc\u03bf\u03c1\u03c6\u03ae)" },
+        { "lang": "English", "word": "morph, morphology, amorphous" }
+      ]
+    },
+    "bhergh": {
+      "root": "*b\u02b0erg\u02b0-",
+      "meaning": "to rise, high, hill",
+      "descendants": [
+        { "lang": "English", "word": "barrow, burg, berg, borough" }
+      ]
+    },
+    "bhereg": {
+      "root": "*b\u02b0ereg-",
+      "meaning": "to shine, bright, white",
+      "descendants": [
+        { "lang": "Sanskrit", "word": "bhr\u0101j (\u092d\u094d\u0930\u093e\u091c\u094d)" },
+        { "lang": "English", "word": "bright, birch" }
+      ]
+    },
+    "kweit": {
+      "root": "*kweit-",
+      "meaning": "white, bright",
+      "descendants": [
+        { "lang": "Sanskrit", "word": "\u015bvet\u00e1 (\u0936\u094d\u0935\u0947\u0924)" },
+        { "lang": "English", "word": "white, wheat" }
+      ]
+    },
+    "bhleg": {
+      "root": "*b\u02b0leg-",
+      "meaning": "to burn, to shine",
+      "descendants": [
+        { "lang": "Latin", "word": "flagr\u014d" },
+        { "lang": "Ancient Greek", "word": "phl\u00e9g\u014d (\u03c6\u03bb\u03ad\u03b3\u03c9)" },
+        { "lang": "English", "word": "black, bleach, flame, flash" }
+      ]
+    },
+    "hreudh": {
+      "root": "*h\u2081rewd\u02b0-",
+      "meaning": "red",
+      "descendants": [
+        { "lang": "Latin", "word": "ruber, rubeus" },
+        { "lang": "Sanskrit", "word": "rudh\u00edr\u00e1 (\u0930\u0941\u0927\u093f\u0930)" },
+        { "lang": "Ancient Greek", "word": "eruthr\u00f3s (\u1f10\u03c1\u03c5\u03b8\u03c1\u03cc\u03c2)" },
+        { "lang": "English", "word": "red, ruby, rust" }
+      ]
+    },
+    "bhlew": {
+      "root": "*b\u02b0lew-",
+      "meaning": "to shine, to flash",
+      "descendants": [
+        { "lang": "Latin", "word": "fl\u0101vus" },
+        { "lang": "English", "word": "blue, blaze, bland, bleach" }
+      ]
+    },
+    "ghel": {
+      "root": "*g\u02b0el-",
+      "meaning": "to shine, to gleam; gold, yellow",
+      "descendants": [
+        { "lang": "Latin", "word": "helvus" },
+        { "lang": "English", "word": "gold, yellow, gleam, glow, glass" }
+      ]
+    },
+    "harg": {
+      "root": "*h\u2082erg-",
+      "meaning": "shining, white",
+      "descendants": [
+        { "lang": "Latin", "word": "argentum" },
+        { "lang": "Ancient Greek", "word": "\u00e1rguros (\u1f04\u03c1\u03b3\u03c5\u03c1\u03bf\u03c2)" },
+        { "lang": "Sanskrit", "word": "arjun\u00e1 (\u0905\u0930\u094d\u091c\u0941\u0928)" },
+        { "lang": "English", "word": "silver (via Germanic), argent" }
+      ]
+    },
+    "heyos": {
+      "root": "*h\u2082eyos-",
+      "meaning": "metal, copper, bronze",
+      "descendants": [
+        { "lang": "Latin", "word": "aes, aeris" },
+        { "lang": "Sanskrit", "word": "\u00e1yas (\u0905\u092f\u0938\u094d)" },
+        { "lang": "English", "word": "iron, ore, era" }
+      ]
+    },
+    "met": {
+      "root": "*met-",
+      "meaning": "to dig, mine",
+      "descendants": [
+        { "lang": "Ancient Greek", "word": "m\u00e9tallon (\u03bc\u03ad\u03c4\u03b1\u03bb\u03bb\u03bf\u03bd)" },
+        { "lang": "English", "word": "metal, mine, medal" }
+      ]
+    },
+    "dhewb": {
+      "root": "*d\u02b0ewb-",
+      "meaning": "deep, hollow",
+      "descendants": [
+        { "lang": "English", "word": "deep, dip, dive" }
+      ]
+    },
+    "weyt": {
+      "root": "*weyt-",
+      "meaning": "wide, broad",
+      "descendants": [
+        { "lang": "English", "word": "wide, width" }
+      ]
+    },
+    "ret": {
+      "root": "*ret-",
+      "meaning": "to run, to roll",
+      "descendants": [
+        { "lang": "Latin", "word": "rota" },
+        { "lang": "Sanskrit", "word": "r\u00e1tha (\u0930\u0925)" },
+        { "lang": "English", "word": "round, roll, rotate, wheel" }
+      ]
+    },
+    "sker": {
+      "root": "*sker-",
+      "meaning": "to cut",
+      "descendants": [
+        { "lang": "Latin", "word": "cort\u012bna" },
+        { "lang": "Ancient Greek", "word": "ke\u00edr\u014d (\u03ba\u03b5\u03af\u03c1\u03c9)" },
+        { "lang": "English", "word": "sharp, shear, score, short" }
+      ]
+    },
+    "smey": {
+      "root": "*smey-",
+      "meaning": "to laugh, to smile",
+      "descendants": [
+        { "lang": "Sanskrit", "word": "sm\u00e1yate (\u0938\u094d\u092e\u092f\u0924\u0947)" },
+        { "lang": "English", "word": "smile, smirk" }
+      ]
+    },
+    "kar": {
+      "root": "*kar-",
+      "meaning": "hard",
+      "descendants": [
+        { "lang": "Ancient Greek", "word": "krat\u00fas (\u03ba\u03c1\u03b1\u03c4\u03cd\u03c2)" },
+        { "lang": "English", "word": "hard, -cracy" }
+      ]
+    },
+    "meldh": {
+      "root": "*meld\u02b0-",
+      "meaning": "soft, tender",
+      "descendants": [
+        { "lang": "Latin", "word": "mollis" },
+        { "lang": "English", "word": "melt, mild, malt, smelt" }
+      ]
+    },
+    "gwher": {
+      "root": "*g\u02b7\u02b0er-",
+      "meaning": "warm, hot",
+      "descendants": [
+        { "lang": "Latin", "word": "formus" },
+        { "lang": "Sanskrit", "word": "gharma (\u0918\u0930\u094d\u092e)" },
+        { "lang": "Ancient Greek", "word": "therm\u00f3s (\u03b8\u03b5\u03c1\u03bc\u03cc\u03c2)" },
+        { "lang": "English", "word": "warm, thermal" }
+      ]
+    },
+    "gel": {
+      "root": "*gel-",
+      "meaning": "cold, to freeze",
+      "descendants": [
+        { "lang": "Latin", "word": "gel\u016b, glacies" },
+        { "lang": "English", "word": "cold, cool, chill, gel, glacier" }
+      ]
+    },
+    "ters": {
+      "root": "*ters-",
+      "meaning": "to dry",
+      "descendants": [
+        { "lang": "Latin", "word": "terra, torr\u0113\u014d" },
+        { "lang": "English", "word": "dry, thirst, terrain, toast" }
+      ]
+    },
+    "pleh1": {
+      "root": "*pleh\u2081-",
+      "meaning": "to fill",
+      "descendants": [
+        { "lang": "Latin", "word": "ple\u014d, pl\u0113nus" },
+        { "lang": "Sanskrit", "word": "p\u016br\u00e1 (\u092a\u0942\u0930)" },
+        { "lang": "Ancient Greek", "word": "pl\u1e17r\u0113s (\u03c0\u03bb\u03ae\u03c1\u03b7\u03c2)" },
+        { "lang": "English", "word": "full, fill, plenty, plus, poly-" }
+      ]
+    },
+    "hewp": {
+      "root": "*hewp-",
+      "meaning": "to open",
+      "descendants": [
+        { "lang": "Latin", "word": "aperi\u014d" },
+        { "lang": "English", "word": "open, up" }
+      ]
+    },
+    "klew": {
+      "root": "*\u1e31lew-",
+      "meaning": "to hear; fame",
+      "descendants": [
+        { "lang": "Latin", "word": "clueo, inclutus" },
+        { "lang": "Sanskrit", "word": "\u015br\u00f3tra (\u0936\u094d\u0930\u094b\u0924\u094d\u0930)" },
+        { "lang": "Ancient Greek", "word": "kl\u00e9os (\u03ba\u03bb\u03ad\u03bf\u03c2)" },
+        { "lang": "English", "word": "listen, loud, Clio" }
+      ]
+    },
+    "ghen": {
+      "root": "*g\u02b0en-",
+      "meaning": "to begin, to beget",
+      "descendants": [
+        { "lang": "Latin", "word": "genus, gign\u014d" },
+        { "lang": "Sanskrit", "word": "j\u00e1nati (\u091c\u0928\u0924\u093f)" },
+        { "lang": "Ancient Greek", "word": "g\u00ednos (\u03b3\u03af\u03bd\u03bf\u03c2)" },
+        { "lang": "English", "word": "kin, genus, gene, generate, begin" }
+      ]
+    },
+    "hent": {
+      "root": "*h\u2082ent-",
+      "meaning": "front, end",
+      "descendants": [
+        { "lang": "Latin", "word": "ante" },
+        { "lang": "English", "word": "end, ante, anti-, answer" }
+      ]
+    },
+    "kerh": {
+      "root": "*kerh-",
+      "meaning": "to make, to create",
+      "descendants": [
+        { "lang": "Latin", "word": "cre\u014d, cre\u0101re" },
+        { "lang": "English", "word": "create, crescent, concrete" }
+      ]
+    },
+    "strew": {
+      "root": "*strew-",
+      "meaning": "to spread, to strew",
+      "descendants": [
+        { "lang": "Latin", "word": "stru\u014d, d\u0113stru\u014d" },
+        { "lang": "English", "word": "strew, straw, destroy, structure" }
+      ]
+    },
+    "seh2g": {
+      "root": "*seh\u2082g-",
+      "meaning": "to seek out, to track",
+      "descendants": [
+        { "lang": "Latin", "word": "s\u0101gi\u014d" },
+        { "lang": "English", "word": "seek, search, sage, presage" }
+      ]
+    },
+    "leyt": {
+      "root": "*leyt-",
+      "meaning": "to go, to depart",
+      "descendants": [
+        { "lang": "English", "word": "lead (via Germanic)" }
+      ]
+    },
+    "sekw": {
+      "root": "*sekw-",
+      "meaning": "to follow",
+      "descendants": [
+        { "lang": "Latin", "word": "sequor" },
+        { "lang": "Sanskrit", "word": "s\u00e1cate (\u0938\u091a\u0924\u0947)" },
+        { "lang": "Ancient Greek", "word": "h\u00e9pomai (\u1f15\u03c0\u03bf\u03bc\u03b1\u03b9)" },
+        { "lang": "English", "word": "follow, second, sequence, sect" }
+      ]
+    },
+    "sent": {
+      "root": "*sent-",
+      "meaning": "to feel, to perceive",
+      "descendants": [
+        { "lang": "Latin", "word": "senti\u014d" },
+        { "lang": "English", "word": "send, sense, sentence, sentiment" }
+      ]
+    },
+    "dek": {
+      "root": "*dek-",
+      "meaning": "to take, to accept",
+      "descendants": [
+        { "lang": "Latin", "word": "dece\u014d, decet" },
+        { "lang": "Ancient Greek", "word": "d\u00e9khomai (\u03b4\u03ad\u03c7\u03bf\u03bc\u03b1\u03b9)" },
+        { "lang": "English", "word": "take (via Norse), decent, doctor" }
+      ]
+    },
+    "tag": {
+      "root": "*tag-",
+      "meaning": "to touch, to handle",
+      "descendants": [
+        { "lang": "Latin", "word": "tang\u014d, t\u0101ctus" },
+        { "lang": "English", "word": "touch, tact, tangible, task, tax" }
+      ]
+    },
+    "pele": {
+      "root": "*pelh-",
+      "meaning": "to feel, to touch",
+      "descendants": [
+        { "lang": "Latin", "word": "palp\u014d" },
+        { "lang": "English", "word": "feel, palpable, psalm" }
+      ]
+    },
+    "hod": {
+      "root": "*h\u2083ed-",
+      "meaning": "to smell",
+      "descendants": [
+        { "lang": "Latin", "word": "odor" },
+        { "lang": "English", "word": "odor, olfactory" }
+      ]
+    },
+    "gews": {
+      "root": "*\u01f5ews-",
+      "meaning": "to taste, to try, to choose",
+      "descendants": [
+        { "lang": "Latin", "word": "g\u016bst\u014d, gustus" },
+        { "lang": "Ancient Greek", "word": "ge\u00fa\u014d (\u03b3\u03b5\u03cd\u03c9)" },
+        { "lang": "English", "word": "choose, gusto, taste (via Latin)" }
+      ]
+    },
+    "wen": {
+      "root": "*wenh\u2081-",
+      "meaning": "to wish, to desire, to love",
+      "descendants": [
+        { "lang": "Latin", "word": "venus, vener\u014d" },
+        { "lang": "Sanskrit", "word": "v\u00e1nati (\u0935\u0928\u0924\u093f)" },
+        { "lang": "English", "word": "want, wish, win, Venus, wont" }
+      ]
+    },
+    "welh": {
+      "root": "*welh\u2081-",
+      "meaning": "to wish, to will, to choose",
+      "descendants": [
+        { "lang": "Latin", "word": "vol\u014d, velle" },
+        { "lang": "English", "word": "will, wealth, well, voluntary" }
+      ]
+    },
+    "deyk": {
+      "root": "*dey\u1e31-",
+      "meaning": "to show, to point",
+      "descendants": [
+        { "lang": "Latin", "word": "d\u012bc\u014d, dic\u0101re" },
+        { "lang": "Sanskrit", "word": "di\u015b\u00e1ti (\u0926\u093f\u0936\u0924\u093f)" },
+        { "lang": "Ancient Greek", "word": "de\u00edknymi (\u03b4\u03b5\u03af\u03ba\u03bd\u03c5\u03bc\u03b9)" },
+        { "lang": "English", "word": "teach, token, digit, indicate" }
+      ]
+    },
+    "leys": {
+      "root": "*leys-",
+      "meaning": "track, furrow",
+      "descendants": [
+        { "lang": "Latin", "word": "l\u012bra, d\u0113l\u012brium" },
+        { "lang": "English", "word": "learn, lore, last (footprint)" }
+      ]
+    },
+    "hreyd": {
+      "root": "*h\u2082reyd-",
+      "meaning": "to advise, to count",
+      "descendants": [
+        { "lang": "English", "word": "read, riddle" }
+      ]
+    },
+    "pew": {
+      "root": "*pew-",
+      "meaning": "to cut, to strike, to count",
+      "descendants": [
+        { "lang": "Latin", "word": "put\u014d, amput\u014d" },
+        { "lang": "English", "word": "count (via Latin), compute" }
+      ]
+    },
+    "nem": {
+      "root": "*nem-",
+      "meaning": "to take, to distribute",
+      "descendants": [
+        { "lang": "Latin", "word": "numerus" },
+        { "lang": "Ancient Greek", "word": "n\u00e9m\u014d (\u03bd\u03ad\u03bc\u03c9)" },
+        { "lang": "English", "word": "number, nomad, nemesis" }
+      ]
+    },
+    "meh": {
+      "root": "*meh\u2081-",
+      "meaning": "to measure",
+      "descendants": [
+        { "lang": "Latin", "word": "m\u0113tior" },
+        { "lang": "Sanskrit", "word": "m\u00e1ti (\u092e\u093e\u0924\u093f)" },
+        { "lang": "Ancient Greek", "word": "m\u00e9tron (\u03bc\u03ad\u03c4\u03c1\u03bf\u03bd)" },
+        { "lang": "English", "word": "measure, meter, moon, month" }
+      ]
+    },
+    "hoy": {
+      "root": "*h\u2081oy-nos",
+      "meaning": "one, single",
+      "descendants": [
+        { "lang": "Latin", "word": "\u016bnus" },
+        { "lang": "English", "word": "one, a, an, alone" }
+      ]
+    },
+    "dwoh": {
+      "root": "*dw\u00f3h\u2081",
+      "meaning": "two",
+      "descendants": [
+        { "lang": "Latin", "word": "duo" },
+        { "lang": "Sanskrit", "word": "dv\u00e1 (\u0926\u094d\u0935\u093e)" },
+        { "lang": "Ancient Greek", "word": "d\u00fao (\u03b4\u03cd\u03bf)" },
+        { "lang": "English", "word": "two, double, dual, twin" }
+      ]
+    },
+    "treys": {
+      "root": "*tr\u00e9yes",
+      "meaning": "three",
+      "descendants": [
+        { "lang": "Latin", "word": "tr\u0113s" },
+        { "lang": "Sanskrit", "word": "tr\u00e1yas (\u0924\u094d\u0930\u092f\u0938\u094d)" },
+        { "lang": "Ancient Greek", "word": "tre\u00ees (\u03c4\u03c1\u03b5\u1fd6\u03c2)" },
+        { "lang": "English", "word": "three, triple, tribe" }
+      ]
+    },
+    "dekm": {
+      "root": "*d\u00e9\u1e31m\u0325",
+      "meaning": "ten",
+      "descendants": [
+        { "lang": "Latin", "word": "decem" },
+        { "lang": "Sanskrit", "word": "d\u00e1\u015ba (\u0926\u0936)" },
+        { "lang": "Ancient Greek", "word": "d\u00e9ka (\u03b4\u03ad\u03ba\u03b1)" },
+        { "lang": "English", "word": "ten, -teen, decade, decimal" }
+      ]
+    },
+    "kmtom": {
+      "root": "*\u1e31m\u0325t\u00f3m",
+      "meaning": "hundred",
+      "descendants": [
+        { "lang": "Latin", "word": "centum" },
+        { "lang": "Sanskrit", "word": "\u015bat\u00e1m (\u0936\u0924\u092e\u094d)" },
+        { "lang": "Ancient Greek", "word": "hekat\u00f3n (\u1f11\u03ba\u03b1\u03c4\u03cc\u03bd)" },
+        { "lang": "English", "word": "hundred, cent, century" }
+      ]
+    },
+    "menegh": {
+      "root": "*meneg\u02b0-",
+      "meaning": "many, much",
+      "descendants": [
+        { "lang": "English", "word": "many, manifold" }
+      ]
+    },
+    "paw": {
+      "root": "*peh\u2082w-",
+      "meaning": "few, small",
+      "descendants": [
+        { "lang": "Latin", "word": "paucus" },
+        { "lang": "English", "word": "few, poor, pauper" }
+      ]
+    },
+    "sem": {
+      "root": "*sem-",
+      "meaning": "one, together",
+      "descendants": [
+        { "lang": "Latin", "word": "semel, similis" },
+        { "lang": "Sanskrit", "word": "s\u00e1m (\u0938\u092e\u094d)" },
+        { "lang": "Ancient Greek", "word": "he\u00ees (\u03b5\u1f37\u03c2)" },
+        { "lang": "English", "word": "same, similar, simple, single" }
+      ]
+    },
+    "pa": {
+      "root": "*peh\u2082-",
+      "meaning": "to feed, to protect",
+      "descendants": [
+        { "lang": "Latin", "word": "p\u0101sc\u014d, p\u0101nis" },
+        { "lang": "English", "word": "food, feed, foster, pasture" }
+      ]
+    },
+    "peh3": {
+      "root": "*peh\u2083-",
+      "meaning": "to drink",
+      "descendants": [
+        { "lang": "Latin", "word": "p\u014dt\u014d, p\u014dti\u014d" },
+        { "lang": "Sanskrit", "word": "p\u012bbati (\u092a\u093f\u092c\u0924\u093f)" },
+        { "lang": "Ancient Greek", "word": "p\u00edn\u014d (\u03c0\u03af\u03bd\u03c9)" },
+        { "lang": "English", "word": "drink (via Germanic), potion, poison" }
+      ]
+    },
+    "swep": {
+      "root": "*swep-",
+      "meaning": "to sleep",
+      "descendants": [
+        { "lang": "Latin", "word": "sopor" },
+        { "lang": "Sanskrit", "word": "sv\u00e1piti (\u0938\u094d\u0935\u092a\u093f\u0924\u093f)" },
+        { "lang": "Ancient Greek", "word": "h\u00fdpnos (\u1f55\u03c0\u03bd\u03bf\u03c2)" },
+        { "lang": "English", "word": "sleep, soporific, hypnosis" }
+      ]
+    },
+    "dhrewgh": {
+      "root": "*d\u02b0rewg\u02b0-",
+      "meaning": "to deceive, to dream",
+      "descendants": [
+        { "lang": "English", "word": "dream, deceive (via Germanic)" }
+      ]
+    },
+    "hed": {
+      "root": "*h\u2081ed-",
+      "meaning": "to eat",
+      "descendants": [
+        { "lang": "Latin", "word": "ed\u014d" },
+        { "lang": "Sanskrit", "word": "\u00e1dmi (\u0905\u0926\u094d\u092e\u093f)" },
+        { "lang": "Ancient Greek", "word": "\u00e9d\u014d (\u1f14\u03b4\u03c9)" },
+        { "lang": "English", "word": "eat, edible" }
+      ]
+    },
+    "hreg": {
+      "root": "*h\u2083reg-",
+      "meaning": "to straighten, to rule, right",
+      "descendants": [
+        { "lang": "Latin", "word": "r\u0113x, reg\u014d, r\u0113ctus" },
+        { "lang": "Sanskrit", "word": "r\u0101jan (\u0930\u093e\u091c\u0928\u094d)" },
+        { "lang": "English", "word": "king, reign, rule, right, regal, regent" }
+      ]
+    }
+  }
+}
